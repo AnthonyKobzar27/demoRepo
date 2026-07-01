@@ -1,1 +1,1 @@
-@AGENTS.md
+Please make me a personal intern site for my time at apple, please use apple design, ill include a headshot of myself and I would like 3 tabs, Overview, Projects, and Learnings - leave the Projects view blank and use the demoproject directory for this. GO!
